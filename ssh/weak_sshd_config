@@ -1,0 +1,21 @@
+# Weak SSH configuration for training.
+# This file is intentionally insecure and is not intended to be installed as-is.
+
+Port 22
+Protocol 2
+
+PermitRootLogin yes
+PasswordAuthentication yes
+PubkeyAuthentication no
+PermitEmptyPasswords yes
+
+MaxAuthTries 10
+LoginGraceTime 2m
+
+X11Forwarding yes
+AllowTcpForwarding yes
+
+ClientAliveInterval 0
+ClientAliveCountMax 5
+
+# No AllowUsers restriction is set.
