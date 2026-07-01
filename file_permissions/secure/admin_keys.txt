@@ -1,0 +1,2 @@
+admin_console_password=CHANGE_ME_BEFORE_REAL_USE
+recovery_token=training-token-not-for-production

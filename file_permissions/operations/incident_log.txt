@@ -1,0 +1,4 @@
+time,event,handler,status
+0915,Unexpected login from training laptop,Morgan,Investigating
+0942,Default password found on demo router,Avery,Remediated
+1010,USB device reported at desk three,Sam,Escalated
